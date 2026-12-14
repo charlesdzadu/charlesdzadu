@@ -34,26 +34,3 @@ I also worked on [EdoMatch’s job platform](https://www.edomatch.com/) and its 
 **[DANGBE](https://dangbe.org/).** I volunteer my engineering time to a free program for graduates in Togo. I build the [bilingual platform](https://github.com/charlesdzadu/dangbe.org) learners use to submit their work and reviewers use to track progress.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/charlesdzadu/) · [Ask me about a project](https://github.com/charlesdzadu/charlesdzadu/issues/new)
-
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 24 October 2026 - To: 30 October 2026
-
-Total Time: 27 hrs 33 mins
-
-TypeScript   11 hrs 23 mins        ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   41.30 %
-Other        5 hrs 32 mins         ⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   20.12 %
-Markdown     2 hrs 42 mins         ⣿⣿⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   09.80 %
-JavaScript   2 hrs 8 mins          ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   07.75 %
-Terraform    1 hr 13 mins          ⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   04.47 %
-Text         39 mins               ⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.40 %
-Python       36 mins               ⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.19 %
-HTML         26 mins               ⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.59 %
-Dart         17 mins               ⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.08 %
-```
-
-<!--END_SECTION:waka-->
-
-[![wakatime](https://wakatime.com/badge/user/6d8ac926-0fd6-4910-abc9-4f3dd06a877c.svg)](https://wakatime.com/@6d8ac926-0fd6-4910-abc9-4f3dd06a877c)
