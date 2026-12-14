@@ -35,12 +35,6 @@ I also worked on [EdoMatch’s job platform](https://www.edomatch.com/) and its 
 
 [Connect on LinkedIn](https://www.linkedin.com/in/charlesdzadu/) · [Ask me about a project](https://github.com/charlesdzadu/charlesdzadu/issues/new)
 
-<p align="center"> 
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/charlesdzadu/count.svg" />
-</p>
-
-
 
 <!--START_SECTION:waka-->
 
